@@ -1,27 +1,13 @@
-```  
-"dependencies": {
-    "@ptomasroos/react-native-multi-slider": "^2.2.2",
-    "@react-native-community/masked-view": "^0.1.10",
-    "@react-native-community/slider": "^3.0.3",
-    "@react-navigation/native": "^5.9.1",
-    "@react-navigation/stack": "^5.14.1",
-    "@reduxjs/toolkit": "^1.5.0",
-    "dayjs": "^1.10.3",
-    "formik": "^2.2.6",
-    "node-fetch": "^3.0.0-beta.9",
-    "react": "16.13.1",
-    "react-native": "^0.63.4",
-    "react-native-collapsible": "^1.5.3",
-    "react-native-date-picker": "^3.2.8",
-    "react-native-gesture-handler": "^1.9.0",
-    "react-native-paper": "^4.7.1",
-    "react-native-reanimated": "^1.7.0",
-    "react-native-safe-area-context": "^3.1.9",
-    "react-native-screens": "^2.15.2",
-    "react-native-vector-icons": "^8.0.0",
-    "react-redux": "^7.2.2",
-    "redux": "^4.0.5",
-    "styled-components": "^5.2.1",
-    "yup": "^0.32.8"
-  },
-```
+| Name                             | Link                                                                                     | Comments                                                                                           |
+| -------------------------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| Dayjs                            | https://day.js.org/docs/en/parse/parse                                                   | Lightweight help to format date instead of using vanilla JS solutions.                             |
+| Yup                              | https://github.com/jquense/yup                                                           | Controls and validate the data entered by user in the form.                                        |
+| React Native Date Picker         | https://github.com/henninghall/react-native-date-picker                                  | Component that creates a date inpunt.                                                              |
+| React Native Collapsible         | https://github.com/oblador/react-native-collapsible                                      | Component that creates a collapsible card.                                                         |
+| React Navigation                 | https://reactnavigation.org/docs/getting-started                                         | Gives navigtion possibilities within the app.                                                      |
+| Styled-Components                | https://styled-components.com/docs/basics#react-native                                   | Replace the react-native vanilla styling system to get closer to CSS.                              |
+| Formik                           | https://formik.org/docs/overview                                                         | A tool to handle local state changes for forms and therefore be lighter, also pairs well with Yup. |
+| React-Native-Multi-Slider        | https://github.com/ptomasroos/react-native-multi-slider/blob/master/README.md            | Component that creates a slider with which it is possible to create a range.                       |
+| React Native - General Framework | https://reactnative.dev/                                                                 | Main framework for this app.                                                                       |
+| React Native Gesture Handler     | https://docs.swmansion.com/react-native-gesture-handler/docs/api/gesture-handlers/pan-gh | Allows us to create custom input component or to check user interaction with the app.              |
+| React Native Paper               | https://callstack.github.io/react-native-paper/getting-started.html                      | Used for the chip component.                                                                       |
